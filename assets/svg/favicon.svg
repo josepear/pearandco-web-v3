@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Pear&amp;co">
+  <rect width="64" height="64" rx="12" fill="#ff4a1c"/>
+  <path d="M23 49V17h10a9.5 9.5 0 0 1 0 19H23" fill="none" stroke="#11110f" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M37 13c1.2-2.6 3.3-4.2 6-4.8" fill="none" stroke="#11110f" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="48" cy="48" r="5" fill="#e91e63"/>
+</svg>
