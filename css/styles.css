@@ -11,10 +11,10 @@
   --line: rgba(17, 17, 15, 0.2);
   --line-light: rgba(247, 242, 232, 0.22);
 
-  --font-display: "Anton", Impact, "Arial Narrow", sans-serif;
-  --font-serif: "Instrument Serif", Georgia, serif;
-  --font-body: "Inter", system-ui, -apple-system, sans-serif;
-  --font-mono: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-serif: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 
   --container: min(1400px, 92vw);
   --gutter: clamp(1.1rem, 4vw, 3rem);
@@ -307,7 +307,7 @@ figure {
   color: var(--ink);
 }
 
-/* Textos auxiliares en una sola familia (Inter) con sus pesos */
+/* Textos auxiliares en una sola familia (Plus Jakarta Sans) con sus pesos */
 .eyebrow,
 .section-label,
 .btn,
@@ -403,8 +403,10 @@ figure {
   padding: 0.45rem 0;
   border-bottom: 1px solid var(--line);
   font-family: var(--font-display);
-  font-size: clamp(2.2rem, 10vw, 3.6rem);
-  line-height: 1;
+  font-size: clamp(2rem, 9vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
   text-transform: uppercase;
 }
 
@@ -476,10 +478,10 @@ figure {
 .hero__title {
   margin-top: clamp(1.2rem, 2.5vw, 2rem);
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 7.6vw, 8rem);
-  font-weight: 400;
-  line-height: 0.92;
-  letter-spacing: -0.01em;
+  font-size: clamp(2.1rem, 6.4vw, 6.4rem);
+  font-weight: 800;
+  line-height: 0.96;
+  letter-spacing: -0.045em;
   text-transform: uppercase;
 }
 
@@ -493,7 +495,7 @@ figure {
 
 .hero__line--outline {
   color: transparent;
-  -webkit-text-stroke: clamp(1.2px, 0.16vw, 2.4px) var(--ink);
+  -webkit-text-stroke: clamp(1.4px, 0.14vw, 2.2px) var(--ink);
 }
 
 .hero__line--orange {
@@ -501,13 +503,14 @@ figure {
 }
 
 .hero__line--serif {
-  margin-top: 0.08em;
-  max-width: 12em;
+  margin-top: 0.12em;
+  max-width: 100%;
   font-family: var(--font-serif);
-  font-size: 0.82em;
+  font-size: 0.56em;
   font-style: italic;
-  line-height: 0.95;
-  letter-spacing: -0.03em;
+  font-weight: 500;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
   text-transform: none;
 }
 
@@ -680,8 +683,10 @@ figure {
   background: var(--paper);
   box-shadow: 5px 5px 0 var(--ink);
   font-family: var(--font-display);
-  font-size: 1.35rem;
-  line-height: 0.9;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 0.95;
   text-align: center;
   transform: rotate(8deg);
   animation: stickerFloat 7s ease-in-out infinite;
@@ -735,7 +740,9 @@ figure {
   gap: 1.2rem;
   padding-right: 1.2rem;
   font-family: var(--font-display);
-  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-size: clamp(0.92rem, 1.35vw, 1.12rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -775,8 +782,10 @@ figure {
   gap: 1.2rem;
   padding: 0.35rem 1.2rem 0.35rem 0;
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 3.2vw, 2.8rem);
-  line-height: 1.05;
+  font-size: clamp(1.25rem, 2.7vw, 2.3rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -820,17 +829,18 @@ figure {
 .services__head h2 {
   margin-top: 1rem;
   font-family: var(--font-display);
-  font-size: clamp(3rem, 7vw, 7rem);
-  font-weight: 400;
-  line-height: 0.94;
-  letter-spacing: -0.01em;
+  font-size: clamp(2rem, 5.2vw, 5.2rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
   text-transform: uppercase;
 }
 
 .services__head h2 em {
   font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 400;
+  font-weight: 500;
+  letter-spacing: -0.02em;
   color: var(--orange);
   text-transform: none;
 }
@@ -933,10 +943,10 @@ figure {
 .pillar__title {
   margin-top: 0.65rem;
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 7vw, 7rem);
-  font-weight: 400;
-  line-height: 0.9;
-  letter-spacing: -0.01em;
+  font-size: clamp(2rem, 4.6vw, 4.6rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.045em;
   text-transform: uppercase;
 }
 
@@ -1005,10 +1015,10 @@ figure {
 
 .service-card h4 {
   font-family: var(--font-display);
-  font-size: clamp(1.3rem, 1.8vw, 1.7rem);
-  font-weight: 400;
-  line-height: 1.02;
-  letter-spacing: 0.005em;
+  font-size: clamp(1.1rem, 1.5vw, 1.45rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
   text-transform: uppercase;
 }
 
@@ -1121,17 +1131,18 @@ figure {
 
 .clients__head h2 {
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 7vw, 7rem);
-  font-weight: 400;
-  line-height: 0.92;
-  letter-spacing: -0.01em;
+  font-size: clamp(2.1rem, 5.2vw, 5.2rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.04em;
   text-transform: uppercase;
 }
 
 .clients__head h2 em {
   font-family: var(--font-serif);
-  font-weight: 400;
+  font-weight: 500;
   font-style: italic;
+  letter-spacing: -0.02em;
   color: var(--cream);
   text-transform: none;
 }
@@ -1189,9 +1200,10 @@ figure {
   white-space: nowrap;
   padding-block: clamp(0.7rem, 1.4vw, 1.1rem);
   font-family: var(--font-display);
-  font-size: clamp(1.35rem, 2.8vw, 2.6rem);
-  line-height: 1;
-  letter-spacing: -0.005em;
+  font-size: clamp(1.15rem, 2.2vw, 2rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
   text-transform: uppercase;
 }
 
@@ -1264,17 +1276,18 @@ figure {
   z-index: 1;
   max-width: 58rem;
   font-family: var(--font-display);
-  font-size: clamp(2.3rem, 5.5vw, 5.5rem);
-  font-weight: 400;
-  line-height: 0.98;
-  letter-spacing: -0.01em;
+  font-size: clamp(1.9rem, 4.4vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
   text-transform: uppercase;
 }
 
 .manifesto h2 em {
   font-family: var(--font-serif);
   font-style: italic;
-  font-weight: 400;
+  font-weight: 500;
+  letter-spacing: -0.02em;
   color: var(--orange);
   text-transform: none;
 }
@@ -1320,9 +1333,10 @@ figure {
 
 .principles h3 {
   font-family: var(--font-display);
-  font-size: clamp(1.8rem, 2.8vw, 2.4rem);
-  font-weight: 400;
-  line-height: 1;
+  font-size: clamp(1.5rem, 2.3vw, 2rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
   text-transform: uppercase;
 }
 
@@ -1379,9 +1393,10 @@ figure {
 
 .method__steps h3 {
   font-family: var(--font-display);
-  font-size: clamp(1.5rem, 2.3vw, 2rem);
-  font-weight: 400;
-  line-height: 1;
+  font-size: clamp(1.25rem, 1.9vw, 1.65rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
   text-transform: uppercase;
 }
 
@@ -1416,9 +1431,10 @@ figure {
 .contact__head h2 {
   margin: 1rem 0 clamp(2rem, 4vw, 3.2rem);
   font-family: var(--font-display);
-  font-size: clamp(4rem, 13vw, 12rem);
-  font-weight: 400;
-  line-height: 0.78;
+  font-size: clamp(2.6rem, 9.5vw, 8.5rem);
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: -0.05em;
   text-transform: uppercase;
 }
 
@@ -1467,8 +1483,10 @@ figure {
 
 .contact__direct a {
   font-family: var(--font-display);
-  font-size: clamp(1.4rem, 2.4vw, 2rem);
-  line-height: 1.15;
+  font-size: clamp(1.15rem, 2vw, 1.65rem);
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
   text-transform: uppercase;
   border-bottom: 1.5px solid transparent;
   transition: border-color 0.25s ease;
@@ -2046,7 +2064,7 @@ figure {
   }
 
   .clients__track li {
-    font-size: clamp(1.25rem, 4.2vw, 2rem);
+    font-size: clamp(1.05rem, 3.2vw, 1.6rem);
   }
 }
 
@@ -2063,12 +2081,12 @@ figure {
   }
 
   .hero__title {
-    font-size: clamp(2.55rem, 12.5vw, 3.6rem);
-    line-height: 1;
+    font-size: clamp(2.1rem, 9.6vw, 3rem);
+    line-height: 1.02;
   }
 
   .hero__line--serif {
-    line-height: 1;
+    line-height: 1.08;
   }
 
   .hero__lead {
@@ -2097,13 +2115,13 @@ figure {
   }
 
   .services__head h2 {
-    font-size: clamp(2.8rem, 13vw, 4rem);
-    line-height: 1;
+    font-size: clamp(2rem, 9.5vw, 2.9rem);
+    line-height: 1.04;
   }
 
   .pillar__title {
-    font-size: clamp(2.6rem, 12vw, 3.8rem);
-    line-height: 0.95;
+    font-size: clamp(1.9rem, 8.6vw, 2.6rem);
+    line-height: 1.05;
   }
 
   .service-card {
@@ -2111,24 +2129,24 @@ figure {
   }
 
   .service-card h4 {
-    font-size: 1.3rem;
+    font-size: 1.1rem;
   }
 
   .clients__head h2 {
-    font-size: clamp(2.6rem, 11.5vw, 3.8rem);
-    line-height: 0.96;
+    font-size: clamp(1.9rem, 9vw, 2.7rem);
+    line-height: 1.02;
   }
 
   .clients__track li {
-    font-size: 1.25rem;
+    font-size: 1.1rem;
   }
 
   .manifesto h2 {
-    line-height: 1.04;
+    line-height: 1.08;
   }
 
   .contact__head h2 {
-    font-size: clamp(3.6rem, 18vw, 5rem);
+    font-size: clamp(2.3rem, 11vw, 3.2rem);
   }
 
   .contact__grid {

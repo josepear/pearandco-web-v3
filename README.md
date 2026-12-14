@@ -8,9 +8,7 @@ https://josepear.github.io/pearandco-web-v3/
 
 ## Dirección creativa
 
-- **Tipografía display:** Anton.
-- **Acentos serif:** Instrument Serif (cursiva).
-- **Textos, etiquetas, listas y botones:** Inter (una sola familia con sus pesos).
+- **Tipografía:** Plus Jakarta Sans en toda la web, usando sus distintos pesos e itálicas para jerarquizar títulos, etiquetas y textos.
 - **Paleta:** papel cálido (`#f2ede3`), tinta (`#11110f`), naranja (`#ff4a1c`) y rosa (`#e91e63`).
 - Cada pilar de servicios tiene su propia identidad cromática: comunicación en negro, transformación digital en naranja y creatividad en papel con acento rosa.
 - Animación Lottie en el hero (`assets/lottie/hero-animation.json`) cargada con `lottie-player` desde CDN.
