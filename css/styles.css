@@ -493,9 +493,10 @@ figure {
   animation-delay: var(--d, 0s);
 }
 
-.hero__line--outline {
-  color: transparent;
-  -webkit-text-stroke: clamp(1.4px, 0.14vw, 2.2px) var(--ink);
+.hero__line--light {
+  color: var(--ink);
+  font-weight: 300;
+  letter-spacing: -0.03em;
 }
 
 .hero__line--orange {
@@ -798,14 +799,15 @@ figure {
   color: var(--orange);
 }
 
-.flow-band__track--outline span {
-  color: transparent;
-  -webkit-text-stroke: 1.2px var(--cream);
+.flow-band__track--light span {
+  color: var(--cream);
+  font-weight: 300;
+  font-style: italic;
 }
 
-.flow-band__track--outline i {
-  -webkit-text-stroke: 0;
+.flow-band__track--light i {
   color: var(--orange);
+  font-style: normal;
 }
 
 /* --------------------------------------------------------------------------
@@ -1213,12 +1215,15 @@ figure {
   font-family: var(--font-mono);
   font-size: 0.38em;
   color: var(--ink);
-  -webkit-text-stroke: 0;
+  font-weight: 500;
+  font-style: normal;
 }
 
-.clients__track--outline li {
-  color: transparent;
-  -webkit-text-stroke: 1.3px var(--ink);
+.clients__track--light li {
+  color: var(--ink);
+  font-weight: 300;
+  font-style: italic;
+  letter-spacing: -0.025em;
 }
 
 /* --------------------------------------------------------------------------
