@@ -14,7 +14,7 @@
   --font-display: "Anton", Impact, "Arial Narrow", sans-serif;
   --font-serif: "Instrument Serif", Georgia, serif;
   --font-body: "Inter", system-ui, -apple-system, sans-serif;
-  --font-mono: "Space Mono", ui-monospace, monospace;
+  --font-mono: "Inter", system-ui, -apple-system, sans-serif;
 
   --container: min(1400px, 92vw);
   --gutter: clamp(1.1rem, 4vw, 3rem);
@@ -171,6 +171,32 @@ figure {
 .clients .section-label,
 .manifesto .section-label {
   color: var(--ink);
+}
+
+/* Textos auxiliares en una sola familia (Inter) con sus pesos */
+.eyebrow,
+.section-label,
+.btn,
+.link,
+.hero__meta,
+.pillar__num,
+.pillar__cta,
+.service-card__num,
+.service-card__list li,
+.clients__note,
+.manifesto__note,
+.principles span,
+.method__note,
+.method__steps span,
+.contact__label,
+.contact__place,
+.socials a,
+.field label,
+.footer__copy,
+.footer__nav,
+.footer__legal,
+.footer__credits {
+  font-weight: 500;
 }
 
 /* --------------------------------------------------------------------------
@@ -339,10 +365,11 @@ figure {
 
 .hero__line--serif {
   margin-top: 0.08em;
+  max-width: 12em;
   font-family: var(--font-serif);
-  font-size: 0.94em;
+  font-size: 0.82em;
   font-style: italic;
-  line-height: 0.92;
+  line-height: 0.95;
   letter-spacing: -0.03em;
   text-transform: none;
 }

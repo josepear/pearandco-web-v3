@@ -1,6 +1,6 @@
 # Pear&co — Web corporativa
 
-Web estática de **Pear&co** (comunicación, transformación digital y creatividad). Sin WordPress, sin CMS y sin backend: HTML5, CSS y JavaScript puros listos para subir a cualquier hosting compartido.
+Web estática de **Pear&co** (comunicación global, digital y organización para empresas e instituciones). Sin WordPress, sin CMS y sin backend: HTML5, CSS y JavaScript puros listos para subir a cualquier hosting compartido.
 
 ## Preview
 
@@ -10,8 +10,7 @@ https://josepear.github.io/pearandco-web-v3/
 
 - **Tipografía display:** Anton.
 - **Acentos serif:** Instrument Serif (cursiva).
-- **Texto:** Inter.
-- **Etiquetas y botones:** Space Mono.
+- **Textos, etiquetas, listas y botones:** Inter (una sola familia con sus pesos).
 - **Paleta:** papel cálido (`#f2ede3`), tinta (`#11110f`), naranja (`#ff4a1c`) y rosa (`#e91e63`).
 - Cada pilar de servicios tiene su propia identidad cromática: comunicación en negro, transformación digital en naranja y creatividad en papel con acento rosa.
 - Animación Lottie en el hero (`assets/lottie/hero-animation.json`) cargada con `lottie-player` desde CDN.
