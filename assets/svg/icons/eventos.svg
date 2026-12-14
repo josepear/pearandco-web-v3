@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="eventos">
+
+  <path d="M6 42V22a18 18 0 0 1 36 0v20"/>
+  <path d="M2 42h44"/>
+  <path d="M13 42V26a11 11 0 0 1 22 0v16"/>
+  <path d="M21 42V30h6v12"/>
+  <path d="M24 4v5M20 7l4-3 4 3"/>
+</svg>
