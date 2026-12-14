@@ -61,6 +61,7 @@
 
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
   <!-- Sprite de iconos line-art propios -->
   <svg class="icon-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
@@ -234,6 +235,8 @@
 
     <!-- HERO -->
     <section class="hero" id="inicio">
+      <span class="decor decor--circle decor--hero-circle" aria-hidden="true" data-parallax-x="-30" data-parallax-y="-40"></span>
+      <span class="decor decor--star decor--hero-star" aria-hidden="true" data-parallax-x="26" data-parallax-y="-26">✳</span>
       <div class="hero__inner">
         <div class="hero__copy">
           <p class="eyebrow" data-reveal>Comunicación global, digital y organización para empresas e instituciones · Canarias</p>
@@ -265,18 +268,18 @@
         </div>
 
         <div class="hero__media" data-reveal="right" style="--reveal-delay:.2s">
-          <div class="hero__lottie" aria-hidden="true">
+          <div class="hero__lottie" aria-hidden="true" data-parallax-x="-28" data-parallax-y="-36">
             <lottie-player src="assets/lottie/hero-animation.json" background="transparent" speed="0.9" loop autoplay></lottie-player>
           </div>
           <span class="hero__vertical">Estudio independiente · Las Palmas de Gran Canaria</span>
-          <figure class="hero__figure">
+          <figure class="hero__figure" data-parallax-y="34">
             <picture>
               <source srcset="assets/img/pear-detail.webp" type="image/webp">
               <img src="assets/img/pear-detail.jpg" alt="" width="560" height="700" fetchpriority="high">
             </picture>
             <figcaption>Pear&amp;co / Estudio creativo</figcaption>
           </figure>
-          <span class="hero__sticker">P&amp;CO<small>Canarias</small></span>
+          <span class="hero__sticker" data-parallax-x="-22" data-parallax-y="-28">P&amp;CO<small>Canarias</small></span>
         </div>
       </div>
 
@@ -303,17 +306,19 @@
       </header>
 
       <article class="pillar pillar--comunicacion" id="comunicacion-pillar" aria-labelledby="pillar-comunicacion">
+        <span class="decor decor--circle decor--p1-circle" aria-hidden="true" data-parallax-y="55"></span>
+        <span class="decor decor--star decor--p1-star" aria-hidden="true" data-parallax-x="-26" data-parallax-y="32">✳</span>
         <div class="pillar__inner">
           <header class="pillar__head" data-reveal>
-            <div class="pillar__title-wrap">
+            <div class="pillar__title-wrap" data-parallax-x="-18">
               <p class="pillar__num">01 / Pensar</p>
               <h3 class="pillar__title" id="pillar-comunicacion">Comunicación global</h3>
             </div>
-            <p class="pillar__desc">Ayudamos a tu organización a ordenar qué quiere decir, a quién y con qué voz. Estrategia, relato y reputación para comunicar con coherencia y criterio.</p>
+            <p class="pillar__desc" data-parallax-x="18">Ayudamos a tu organización a ordenar qué quiere decir, a quién y con qué voz. Estrategia, relato y reputación para comunicar con coherencia y criterio.</p>
           </header>
 
           <ul class="service-grid" data-reveal-group>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="left">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-consultoria"></use></svg>
                 <span class="service-card__num">01</span>
@@ -326,7 +331,7 @@
                 <li>Mensajes clave y planes</li>
               </ul>
             </li>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="right">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-prensa"></use></svg>
                 <span class="service-card__num">02</span>
@@ -339,7 +344,7 @@
                 <li>Comunicación de crisis</li>
               </ul>
             </li>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="left">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-social"></use></svg>
                 <span class="service-card__num">03</span>
@@ -364,17 +369,19 @@
       </article>
 
       <article class="pillar pillar--digital" id="digital-pillar" aria-labelledby="pillar-digital">
+        <span class="decor decor--square decor--p2-square" aria-hidden="true" data-parallax-y="-48"></span>
+        <span class="decor decor--dot decor--p2-dot" aria-hidden="true" data-parallax-x="24" data-parallax-y="28"></span>
         <div class="pillar__inner">
           <header class="pillar__head" data-reveal>
-            <div class="pillar__title-wrap">
+            <div class="pillar__title-wrap" data-parallax-x="-18">
               <p class="pillar__num">02 / Organizar</p>
               <h3 class="pillar__title" id="pillar-digital">Digital y organización</h3>
             </div>
-            <p class="pillar__desc">Ordenamos procesos, datos y herramientas para que tu empresa trabaje mejor y decida con más criterio. Tecnología útil, sin modas ni complejidad innecesaria.</p>
+            <p class="pillar__desc" data-parallax-x="18">Ordenamos procesos, datos y herramientas para que tu empresa trabaje mejor y decida con más criterio. Tecnología útil, sin modas ni complejidad innecesaria.</p>
           </header>
 
           <ul class="service-grid" data-reveal-group>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="left">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-consultoria"></use></svg>
                 <span class="service-card__num">01</span>
@@ -387,7 +394,7 @@
                 <li>Acompañamiento y formación</li>
               </ul>
             </li>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="right">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-automatizacion"></use></svg>
                 <span class="service-card__num">02</span>
@@ -400,7 +407,7 @@
                 <li>Seguimiento y mejora</li>
               </ul>
             </li>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="left">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-datos"></use></svg>
                 <span class="service-card__num">03</span>
@@ -413,7 +420,7 @@
                 <li>Informes ejecutivos</li>
               </ul>
             </li>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="right">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-web"></use></svg>
                 <span class="service-card__num">04</span>
@@ -438,17 +445,19 @@
       </article>
 
       <article class="pillar pillar--creatividad" id="creatividad-pillar" aria-labelledby="pillar-creatividad">
+        <span class="decor decor--star decor--p3-star" aria-hidden="true" data-parallax-y="30">✳</span>
+        <span class="decor decor--circle decor--p3-circle" aria-hidden="true" data-parallax-x="26" data-parallax-y="-36"></span>
         <div class="pillar__inner">
           <header class="pillar__head" data-reveal>
-            <div class="pillar__title-wrap">
+            <div class="pillar__title-wrap" data-parallax-x="-18">
               <p class="pillar__num">03 / Comunicar</p>
               <h3 class="pillar__title" id="pillar-creatividad">Creatividad con dirección</h3>
             </div>
-            <p class="pillar__desc">La creatividad no va suelta: traduce la estrategia en una identidad y unas piezas con las que tu organización se reconoce y se recuerda.</p>
+            <p class="pillar__desc" data-parallax-x="18">La creatividad no va suelta: traduce la estrategia en una identidad y unas piezas con las que tu organización se reconoce y se recuerda.</p>
           </header>
 
           <ul class="service-grid" data-reveal-group>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="left">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-identidad"></use></svg>
                 <span class="service-card__num">01</span>
@@ -461,7 +470,7 @@
                 <li>Manual y aplicaciones</li>
               </ul>
             </li>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="right">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-campana"></use></svg>
                 <span class="service-card__num">02</span>
@@ -474,7 +483,7 @@
                 <li>Adaptación a medios y formatos</li>
               </ul>
             </li>
-            <li class="service-card" data-reveal>
+            <li class="service-card" data-reveal="left">
               <div class="service-card__top">
                 <svg class="service-card__icon icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="#i-motion"></use></svg>
                 <span class="service-card__num">03</span>
@@ -503,7 +512,7 @@
     <section class="clients" id="clientes" aria-labelledby="clientes-title">
       <header class="clients__head" data-reveal>
         <p class="section-label">02 — Clientes</p>
-        <h2 id="clientes-title">Confían en <em>Pear&amp;co</em>.</h2>
+        <h2 id="clientes-title" data-parallax-x="20">Confían en <em>Pear&amp;co</em>.</h2>
         <p class="clients__intro">Trabajamos con instituciones públicas, grandes marcas y empresas que necesitan ordenar su comunicación, su digital y su forma de trabajar. Estos son algunos de los nombres con los que hemos compartido proyecto.</p>
         <p class="clients__note">Logotipos definitivos próximamente</p>
       </header>
@@ -590,13 +599,14 @@
 
     <!-- MANIFIESTO -->
     <section class="manifesto" id="manifiesto" aria-labelledby="manifiesto-title">
+      <span class="decor decor--circle decor--manifesto-circle" aria-hidden="true" data-parallax-y="-40"></span>
       <div class="manifesto__inner">
-        <span class="manifesto__mark" aria-hidden="true">✳</span>
+        <span class="manifesto__mark" aria-hidden="true" data-parallax-y="60">✳</span>
         <header class="manifesto__head" data-reveal>
           <p class="section-label">03 — Manifiesto</p>
           <p class="manifesto__note">Trabajamos para que lo importante se entienda. Y se recuerde.</p>
         </header>
-        <h2 id="manifiesto-title" data-reveal>No hacemos de todo. Ayudamos a tu empresa a <em>pensar mejor</em>, <em>organizarse</em> y <em>comunicar con sentido</em>.</h2>
+        <h2 id="manifiesto-title" data-reveal data-parallax-y="18">No hacemos de todo. Ayudamos a tu empresa a <em>pensar mejor</em>, <em>organizarse</em> y <em>comunicar con sentido</em>.</h2>
         <div class="manifesto__cols" data-reveal style="--reveal-delay:.1s">
           <p>La comunicación ya no es solo decir más cosas: es decidir qué merece la pena decir, a quién y en qué canal. La tecnología no es instalar herramientas: es ordenar procesos para que el equipo trabaje con menos fricción y mejores datos.</p>
           <p>Por eso sumamos estrategia, comunicación, diseño y desarrollo en un mismo equipo. Entramos cuando hay una decisión importante que tomar, un mensaje que ordenar o una forma de trabajar que mejorar. Sin capas innecesarias, sin promesas vacías y sin proyectos que no aguantan el día a día.</p>
@@ -650,12 +660,26 @@
       </div>
     </section>
 
+    <!-- BANDA DE MOVIMIENTO -->
+    <div class="flow-band" aria-hidden="true">
+      <div class="flow-band__track">
+        <span>Pensar <i>✳</i> Organizar <i>✳</i> Comunicar <i>✳</i> Comunicación global <i>✳</i> Digital <i>✳</i> Organización <i>✳</i></span>
+        <span>Pensar <i>✳</i> Organizar <i>✳</i> Comunicar <i>✳</i> Comunicación global <i>✳</i> Digital <i>✳</i> Organización <i>✳</i></span>
+      </div>
+      <div class="flow-band__track flow-band__track--reverse flow-band__track--outline">
+        <span>Pensar mejor <i>✳</i> Comunicar con sentido <i>✳</i> Creatividad con dirección <i>✳</i> Menos ruido, más criterio <i>✳</i></span>
+        <span>Pensar mejor <i>✳</i> Comunicar con sentido <i>✳</i> Creatividad con dirección <i>✳</i> Menos ruido, más criterio <i>✳</i></span>
+      </div>
+    </div>
+
     <!-- CONTACTO -->
     <section class="contact" id="contacto" aria-labelledby="contacto-title">
+      <span class="decor decor--circle decor--contact-circle" aria-hidden="true" data-parallax-y="-50"></span>
+      <span class="decor decor--dot decor--contact-dot" aria-hidden="true" data-parallax-y="40"></span>
       <div class="contact__inner">
         <header class="contact__head">
           <p class="section-label section-label--dark">04 — Contacto</p>
-          <h2 id="contacto-title" data-reveal>Hablemos<span class="dot" aria-hidden="true"></span></h2>
+          <h2 id="contacto-title" data-reveal data-parallax-x="-18">Hablemos<span class="dot" aria-hidden="true"></span></h2>
         </header>
 
         <div class="contact__grid">

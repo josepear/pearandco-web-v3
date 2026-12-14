@@ -10,12 +10,21 @@
      1. Header
      ------------------------------------------------------------------------ */
   const header = document.querySelector(".site-header");
+  const progressBar = document.querySelector(".scroll-progress");
 
   function onScroll() {
     if (header) header.classList.toggle("is-scrolled", window.scrollY > 10);
+
+    if (progressBar) {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - window.innerHeight;
+      const ratio = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+      progressBar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+    }
   }
 
   window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", onScroll, { passive: true });
   onScroll();
 
   /* ------------------------------------------------------------------------
@@ -99,7 +108,96 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Formulario (Formspree + modo demostración con mailto)
+     4. Parallax suave al scroll
+     ------------------------------------------------------------------------ */
+  const parallaxElements = Array.from(
+    document.querySelectorAll(
+      "[data-parallax-x], [data-parallax-y], [data-parallax-rotate]"
+    )
+  );
+  let parallaxItems = [];
+  let parallaxTicking = false;
+
+  function updateParallax() {
+    if (!parallaxItems.length) return;
+
+    if (reduceMotion.matches) {
+      parallaxItems.forEach(({ el }) => {
+        el.style.translate = "";
+        el.style.rotate = "";
+      });
+      return;
+    }
+
+    const vh = window.innerHeight;
+    const scale = window.innerWidth < 700 ? 0.45 : 1;
+    const viewportCenter = window.scrollY + vh / 2;
+
+    parallaxItems.forEach((item) => {
+      const elCenter = item.baseTop + item.height / 2;
+      const progress = Math.max(
+        -1,
+        Math.min(1, (viewportCenter - elCenter) / (vh * 0.75))
+      );
+      const x = progress * item.px * scale;
+      const y = progress * item.py * scale;
+      item.el.style.translate = `${x.toFixed(2)}px ${y.toFixed(2)}px`;
+      if (item.rot) {
+        item.el.style.rotate = `${(progress * item.rot * scale).toFixed(2)}deg`;
+      }
+    });
+  }
+
+  function measureParallax() {
+    parallaxItems = parallaxElements.map((el) => {
+      const prevTranslate = el.style.translate;
+      const prevRotate = el.style.rotate;
+      el.style.translate = "0px 0px";
+      el.style.rotate = "0deg";
+      const rect = el.getBoundingClientRect();
+      const item = {
+        el,
+        px: parseFloat(el.dataset.parallaxX || "0") || 0,
+        py: parseFloat(el.dataset.parallaxY || "0") || 0,
+        rot: parseFloat(el.dataset.parallaxRotate || "0") || 0,
+        baseTop: rect.top + window.scrollY,
+        height: rect.height,
+      };
+      el.style.translate = prevTranslate;
+      el.style.rotate = prevRotate;
+      return item;
+    });
+    updateParallax();
+  }
+
+  function scheduleParallax() {
+    if (parallaxTicking) return;
+    parallaxTicking = true;
+    window.requestAnimationFrame(() => {
+      parallaxTicking = false;
+      updateParallax();
+    });
+  }
+
+  if (parallaxElements.length) {
+    measureParallax();
+    window.addEventListener("scroll", scheduleParallax, { passive: true });
+    window.addEventListener("resize", () => {
+      measureParallax();
+      scheduleParallax();
+    });
+    window.addEventListener("load", measureParallax);
+
+    if (typeof reduceMotion.addEventListener === "function") {
+      reduceMotion.addEventListener("change", () => {
+        if (reduceMotion.matches) updateParallax();
+        else measureParallax();
+      });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
+     5. Formulario (Formspree + modo demostración con mailto)
      ------------------------------------------------------------------------ */
   const form = document.getElementById("contact-form");
   const status = document.getElementById("form-status");
@@ -174,7 +272,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     5. Lottie (fallback si el custom element no está disponible)
+     6. Lottie (fallback si el custom element no está disponible)
      ------------------------------------------------------------------------ */
   window.addEventListener("load", () => {
     const player = document.querySelector("lottie-player");

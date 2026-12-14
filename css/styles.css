@@ -126,6 +126,140 @@ figure {
   transform: none;
 }
 
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 150;
+  height: 3px;
+  background: var(--orange);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  pointer-events: none;
+}
+
+/* Formas decorativas que viajan por las secciones */
+.decor {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.decor--circle {
+  width: clamp(150px, 24vw, 330px);
+  aspect-ratio: 1;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  opacity: 0.2;
+}
+
+.decor--square {
+  width: clamp(100px, 14vw, 190px);
+  aspect-ratio: 1;
+  border: 2px solid currentColor;
+  opacity: 0.22;
+}
+
+.decor--dot {
+  width: clamp(24px, 4vw, 54px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.35;
+}
+
+.decor--star {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: clamp(3rem, 7vw, 7rem);
+  line-height: 1;
+  color: currentColor;
+  opacity: 0.3;
+}
+
+.decor--hero-circle {
+  top: 12%;
+  right: 3vw;
+  color: var(--orange);
+  animation: driftY 11s ease-in-out infinite;
+}
+
+.decor--hero-star {
+  left: 47%;
+  bottom: 9%;
+  color: var(--pink);
+  animation: driftX 8s ease-in-out infinite;
+}
+
+.decor--p1-circle {
+  top: 8%;
+  right: -70px;
+  color: var(--orange);
+  opacity: 0.28;
+  animation: driftY 12s ease-in-out infinite;
+}
+
+.decor--p1-star {
+  bottom: 9%;
+  left: 40%;
+  color: var(--cream);
+  opacity: 0.14;
+  animation: driftX 9s ease-in-out infinite;
+}
+
+.decor--p2-square {
+  top: 10%;
+  left: -50px;
+  color: var(--ink);
+  animation: driftX 11s ease-in-out infinite;
+}
+
+.decor--p2-dot {
+  bottom: 12%;
+  right: 7%;
+  color: var(--cream);
+  animation: driftY 7s ease-in-out infinite;
+}
+
+.decor--p3-star {
+  top: 8%;
+  right: 5%;
+  color: var(--pink);
+  animation: driftX 9s ease-in-out infinite;
+}
+
+.decor--p3-circle {
+  bottom: -80px;
+  left: -60px;
+  color: var(--pink);
+  opacity: 0.18;
+  animation: driftY 12s ease-in-out infinite;
+}
+
+.decor--manifesto-circle {
+  bottom: 5%;
+  left: -110px;
+  color: var(--orange);
+  opacity: 0.16;
+  animation: driftY 13s ease-in-out infinite;
+}
+
+.decor--contact-circle {
+  right: -120px;
+  bottom: 8%;
+  color: var(--ink);
+  opacity: 0.14;
+  animation: driftY 12s ease-in-out infinite;
+}
+
+.decor--contact-dot {
+  top: 14%;
+  left: 6%;
+  color: var(--cream);
+  opacity: 0.7;
+  animation: driftX 8s ease-in-out infinite;
+}
+
 .arrow {
   width: 17px;
   height: 17px;
@@ -324,11 +458,14 @@ figure {
    HERO
    -------------------------------------------------------------------------- */
 .hero {
+  position: relative;
   overflow: clip;
   padding: clamp(2.5rem, 5vw, 4.5rem) 0 0;
 }
 
 .hero__inner {
+  position: relative;
+  z-index: 1;
   width: var(--container);
   margin-inline: auto;
   display: grid;
@@ -547,6 +684,7 @@ figure {
   line-height: 0.9;
   text-align: center;
   transform: rotate(8deg);
+  animation: stickerFloat 7s ease-in-out infinite;
 }
 
 .hero__sticker small {
@@ -607,10 +745,66 @@ figure {
   color: var(--cream);
 }
 
+/* Banda doble en direcciones opuestas */
+.flow-band {
+  overflow: hidden;
+  padding: 0.25rem 0;
+  background: var(--ink);
+  color: var(--cream);
+  border-block: 2px solid var(--orange);
+}
+
+.flow-band__track {
+  display: flex;
+  width: max-content;
+  animation: marquee 26s linear infinite;
+}
+
+.flow-band__track + .flow-band__track {
+  border-top: 1px solid var(--line-light);
+}
+
+.flow-band__track--reverse {
+  animation-direction: reverse;
+  animation-duration: 31s;
+}
+
+.flow-band__track span {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.2rem;
+  padding: 0.35rem 1.2rem 0.35rem 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3.2vw, 2.8rem);
+  line-height: 1.05;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.flow-band__track i {
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 0.42em;
+  font-weight: 500;
+  color: var(--orange);
+}
+
+.flow-band__track--outline span {
+  color: transparent;
+  -webkit-text-stroke: 1.2px var(--cream);
+}
+
+.flow-band__track--outline i {
+  -webkit-text-stroke: 0;
+  color: var(--orange);
+}
+
 /* --------------------------------------------------------------------------
    SERVICIOS
    -------------------------------------------------------------------------- */
 .services {
+  position: relative;
+  overflow: clip;
   background: var(--ink);
   color: var(--cream);
 }
@@ -665,6 +859,8 @@ figure {
   --card-hover-icon: var(--ink);
   --card-hover-num: rgba(17, 17, 15, 0.62);
 
+  position: relative;
+  overflow: hidden;
   padding: clamp(3.5rem, 7vw, 6.5rem) 0;
   background: var(--pillar-bg);
   color: var(--pillar-fg);
@@ -712,6 +908,8 @@ figure {
 }
 
 .pillar__inner {
+  position: relative;
+  z-index: 1;
   width: var(--container);
   margin-inline: auto;
 }
@@ -1040,6 +1238,7 @@ figure {
   color: rgba(233, 30, 99, 0.14);
   pointer-events: none;
   user-select: none;
+  animation: markFloat 15s ease-in-out infinite;
 }
 
 .manifesto__head {
@@ -1508,22 +1707,35 @@ figure {
 /* --------------------------------------------------------------------------
    REVEAL / ANIMACIONES
    -------------------------------------------------------------------------- */
+[data-parallax-x],
+[data-parallax-y],
+[data-parallax-rotate] {
+  will-change: translate, rotate;
+}
 .js [data-reveal]:not(.is-revealed) {
   opacity: 0;
   transform: translate3d(0, 22px, 0);
 }
 
 .js [data-reveal="right"]:not(.is-revealed) {
-  transform: translate3d(30px, 0, 0);
+  transform: translate3d(42px, 0, 0);
+}
+
+.js [data-reveal="left"]:not(.is-revealed) {
+  transform: translate3d(-42px, 0, 0);
 }
 
 .js [data-reveal].is-revealed {
-  animation: revealIn 0.8s var(--ease) backwards;
+  animation: revealIn 0.85s var(--ease) backwards;
   animation-delay: var(--reveal-delay, 0s);
 }
 
 .js [data-reveal="right"].is-revealed {
   animation-name: revealRight;
+}
+
+.js [data-reveal="left"].is-revealed {
+  animation-name: revealLeft;
 }
 
 @keyframes heroIn {
@@ -1547,11 +1759,72 @@ figure {
 @keyframes revealRight {
   from {
     opacity: 0;
-    transform: translate3d(30px, 0, 0);
+    transform: translate3d(42px, 0, 0);
   }
   to {
     opacity: 1;
     transform: none;
+  }
+}
+
+@keyframes revealLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-42px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes driftX {
+  0%,
+  100% {
+    transform: translate3d(-24px, 0, 0) rotate(-6deg);
+  }
+  50% {
+    transform: translate3d(24px, -18px, 0) rotate(8deg);
+  }
+}
+
+@keyframes driftY {
+  0%,
+  100% {
+    transform: translate3d(0, -22px, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(18px, 22px, 0) rotate(6deg);
+  }
+}
+
+@keyframes stickerFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(8deg);
+  }
+  50% {
+    transform: translate3d(6px, -10px, 0) rotate(12deg);
+  }
+}
+
+@keyframes markFloat {
+  0%,
+  100% {
+    transform: translate3d(-10px, 0, 0) rotate(-4deg);
+  }
+  50% {
+    transform: translate3d(14px, 18px, 0) rotate(8deg);
+  }
+}
+
+@keyframes cardBob {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -6px;
   }
 }
 
@@ -1669,6 +1942,22 @@ figure {
     grid-column: 1 / -1;
   }
 
+  .service-card {
+    animation: cardBob 9s ease-in-out infinite;
+  }
+
+  .service-grid .service-card:nth-child(2) {
+    animation-delay: -2.2s;
+  }
+
+  .service-grid .service-card:nth-child(3) {
+    animation-delay: -4.4s;
+  }
+
+  .service-grid .service-card:nth-child(4) {
+    animation-delay: -6.6s;
+  }
+
   .manifesto__cols {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 2.5rem;
@@ -1722,8 +2011,14 @@ figure {
    RESPONSIVE · TABLET
    -------------------------------------------------------------------------- */
 @media (max-width: 899px) {
-  .js [data-reveal="right"]:not(.is-revealed) {
+  .js [data-reveal="right"]:not(.is-revealed),
+  .js [data-reveal="left"]:not(.is-revealed) {
     transform: translate3d(0, 22px, 0);
+  }
+
+  .js [data-reveal="right"].is-revealed,
+  .js [data-reveal="left"].is-revealed {
+    animation-name: revealIn;
   }
 
   .hero__media {
@@ -1879,8 +2174,27 @@ figure {
   }
 
   .ticker__track,
-  .clients__track {
+  .clients__track,
+  .flow-band__track {
     animation: none;
+  }
+
+  .decor,
+  .hero__sticker,
+  .manifesto__mark,
+  .service-card {
+    animation: none;
+  }
+
+  [data-parallax-x],
+  [data-parallax-y],
+  [data-parallax-rotate] {
+    translate: 0 0 !important;
+    rotate: 0deg !important;
+  }
+
+  .scroll-progress {
+    display: none;
   }
 
   .clients__row {
